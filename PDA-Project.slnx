@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PDA-OpenMP/PDA-OpenMP.vcxproj" Id="cba0739d-5633-4bc2-a550-e420873703ab" />
+  <Project Path="PDA-Sequential/PDA-Sequential.vcxproj" Id="ca8c558e-136c-4882-8e83-6d6bfa059af1" />
+  <Project Path="PDA-Threads/PDA-Threads.vcxproj" Id="735b6b39-753b-4e38-9999-329ba4ca15dd" />
+</Solution>
